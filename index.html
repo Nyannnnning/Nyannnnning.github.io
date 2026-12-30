@@ -1,851 +1,228 @@
 <!doctype html>
-<html lang="zh-Hant" class="no-js">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <meta name="description" content="Ning，FDE 團隊 PM。管 AI 怎麼用、把模型接進工具、把重複工作做成每天自己跑的產線。168 張 AI 工單已交付。" />
-    <meta name="theme-color" content="#f4f6f8" />
-    <meta property="og:title" content="Ning — FDE 團隊 PM" />
-    <meta property="og:description" content="AI 治理、嵌入式 LLM、自動化產線。案例都去敏改編過，數字是真的。" />
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://nyannnnning.github.io/" />
-    <meta property="og:image" content="https://nyannnnning.github.io/og-image.png" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Ning — FDE 團隊 PM，從現場問題到可驗證交付。" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Ning — FDE 團隊 PM" />
-    <meta name="twitter:description" content="AI 治理、嵌入式 LLM、自動化產線。案例都去敏改編過，數字是真的。" />
-    <meta name="twitter:image" content="https://nyannnnning.github.io/og-image.png" />
-    <title>Ning — FDE 團隊 PM</title>
-    <link rel="canonical" href="https://nyannnnning.github.io/" />
-    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="preload" as="image" href="assets/hero-silver-sentinel.webp" type="image/webp" fetchpriority="high" />
-    <link rel="preload" href="assets/fonts/noto-sans-tc-subset.woff2?v=8" as="font" type="font/woff2" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
-    <link href="https://fonts.googleapis.com/css2?family=Mrs+Saint+Delafield&text=Ning&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css?v=20261123-16" />
-    <link rel="stylesheet" href="labs.css?v=20261123-16" />
-    <script>document.documentElement.classList.remove('no-js');</script>
-    <script src="translations.js?v=20261123-16" defer></script>
-    <script src="script.js?v=20261123-16" defer></script>
-    <script src="labs.js?v=20261123-16" defer></script>
-  </head>
-  <body>
-    <a class="skip-link" href="#main" data-i18n="skip">跳到主要內容</a>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ning Chen, technology and geopolitics research</title>
+<meta name="description" content="Ning Chen researches U.S.-China technology competition and builds AI agent workflows in Taipei.">
+<link rel="canonical" href="https://nyannnnning.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nyannnnning.github.io/">
+<meta property="og:title" content="Ning Chen, technology and geopolitics research">
+<meta property="og:description" content="Ning Chen researches U.S.-China technology competition and builds AI agent workflows in Taipei.">
+<meta property="og:image" content="https://nyannnnning.github.io/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Silver flow lines moving around a black glass chip, with the headline I research U.S.-China tech competition and build AI agents that do real work.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0A0B0D">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="styles.css?v=20261230-1">
+</head>
+<body>
+<a class="skip" href="#main" data-zh="跳到主要內容">Skip to content</a>
 
-    <header class="site-header" data-header>
-      <a class="wordmark" href="#top" aria-label="Ning 首頁" data-i18n-aria="homeAria">
-        <span class="wordmark-mark" aria-hidden="true">N/</span>
-        <span>NING</span>
-      </a>
+<header class="nav glass" data-lens="nav">
+  <a class="mark" href="#top">Ning Chen</a>
+  <nav aria-label="Sections" data-zh-aria="頁面區段">
+    <a href="#research" data-zh="研究">Research</a>
+    <a href="#platform" data-zh="情報平台">Intelligence</a>
+    <a href="#ai" data-zh="AI 工作">AI work</a>
+    <a href="#experience" data-zh="經歷">Experience</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Language" data-zh-aria="語言">
+    <button type="button" data-set="en" aria-pressed="true">EN</button>
+    <button type="button" data-set="zh" aria-pressed="false" lang="zh-Hant">中文</button>
+  </div>
+</header>
 
-      <nav class="site-nav" id="site-nav" aria-label="主要導覽" data-menu data-i18n-aria="navAria">
-        <a href="#impact" data-i18n="navImpact">成果</a>
-        <a href="#governance" data-i18n="navProjects">專案</a>
-        <a href="#system" data-i18n="navMethod">工作方式</a>
-        <a href="#trajectory" data-i18n="navTrajectory">成長軌跡</a>
-        <a href="#github">GitHub</a>
-      </nav>
+<main id="main">
+<section class="hero" id="top">
+  <canvas id="flow" aria-hidden="true"></canvas>
+  <div class="hero-in">
+    <h1 data-zh="研究美中科技競爭，&#10;也打造真正上線的&#10;AI 代理。">I research U.S.-China tech competition and build AI agents that do real work.</h1>
+    <p class="lead" data-zh="我在台北，目前是 AI 推動組的高級工程師，過去是地緣政治與科技報導頻道的主研究員。">I am a senior engineer on an AI enablement team in Taipei. Before that, I was head of research for a geopolitics and technology channel.</p>
+    <div class="actions">
+      <a class="btn solid" href="#research" data-zh="看我的研究">See my research</a>
+      <a class="btn glass" data-lens="btn" href="https://www.linkedin.com/in/ning-chen-0bab26106" data-zh="開啟 LinkedIn">Open LinkedIn</a>
+    </div>
+  </div>
+  <div class="hero-foot">
+    <p data-zh="即時流體模擬，移動游標或用手指滑過，可以推動水流。">Live fluid simulation. Move a pointer or finger across it to push the flow.</p>
+    <button type="button" id="motion">Pause motion</button>
+  </div>
+</section>
 
-      <div class="language-switch" role="group" aria-label="語言選擇" data-i18n-aria="languageAria">
-        <button type="button" data-language="zh" aria-pressed="true">中文</button>
-        <button type="button" data-language="en" aria-pressed="false">EN</button>
+<section class="about" id="about">
+  <h2 data-zh="關於我">About me</h2>
+  <div class="prose">
+    <p class="big" data-zh="我用 Agentic Workflow 和多代理調度，重新打造公司的 AI 原生作業流程，提升組織產出的效能與效率。">I use agentic workflows and multi-agent orchestration to rebuild how my company works, so that teams produce more and better work.</p>
+    <p data-zh="在這之前，我是地緣政治與科技報導頻道的主研究員，長年研究中美貿易與科技競爭、先進晶圓製程、AI 軟硬體發展，以及中國政治體制與科技政策。我也研究晶片出口管制的法規，以及管制在實務上的執行與規避。">Before this, I was head of research for a geopolitics and technology channel. I spent years on U.S.-China trade and technology competition, advanced chip manufacturing, AI hardware and software, and PRC political institutions and technology policy. I have also researched chip export controls and how they are enforced and evaded in practice.</p>
+    <p data-zh="我不定期受邀分享與演講，2026 年 12 月和兩位同事到台灣大學資工系的 seminar 課程分享，我談的是 AI 代理工作流在實際工作情境的應用。">I speak from time to time. In December 2026, two colleagues and I gave a guest talk in a computer science seminar at National Taiwan University. My part covered how AI agent workflows are used on the job.</p>
+  </div>
+</section>
+
+<section class="research" id="research">
+  <h2 data-zh="我研究的題目">What I research</h2>
+  <article class="play war" id="war">
+    <canvas role="img" data-zh-aria="西太平洋示意地圖，晶片從供應端經四條路線流向受管制買家" aria-label="Illustrated map of the Western Pacific with four routes from a chip supplier to a restricted buyer"></canvas>
+    <div class="war-ui">
+      <h3 data-zh="晶片出口管制的執行與規避">Chip export controls: enforcement and evasion</h3>
+      <p data-zh="研究法規怎麼寫，也研究它在實務上怎麼運作。">I study what the rules say and how they work in practice.</p>
+      <div class="seg" role="group" data-zh-aria="選擇隊伍" aria-label="Choose a team">
+        <button type="button" data-side="blue" aria-pressed="true">Blue Team</button>
+        <button type="button" data-side="red" aria-pressed="false">Red Team</button>
       </div>
+      <p class="play-hint"></p>
+      <ul class="moves"></ul>
+      <p class="play-log"></p>
+      <p class="note" data-zh="這是簡化的示意模型，路線與地點不代表真實案件。">A simplified model. Routes and locations do not depict real cases.</p>
+    </div>
+  </article>
+  <div class="topics">
+    <ul>
+      <li><h3 data-zh="中美貿易與科技競爭">U.S.-China trade and technology competition</h3></li>
+      <li><h3 data-zh="先進晶圓製程">Advanced chip manufacturing</h3></li>
+      <li><h3 data-zh="AI 軟硬體發展">AI hardware and software</h3></li>
+      <li><h3 data-zh="中國政治體制與科技政策">PRC political institutions and technology policy</h3></li>
+    </ul>
+  </div>
+  <p class="context" data-zh="2023 年 5 月到 2025 年 9 月，我為超過 35 萬訂閱的 YouTube 頻道主導研究與內容，帶 4 人團隊，題目涵蓋 AI、半導體、能源、供應鏈、貨幣政策與美中競爭。">From May 2023 to September 2025, I led research and content for a YouTube channel with more than 350,000 subscribers and managed a team of four. We covered AI, semiconductors, energy, supply chains, monetary policy and U.S.-China competition.</p>
+</section>
 
-      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-button>
-        <span class="sr-only" data-i18n="menuOpen">開啟導覽選單</span>
-        <span></span><span></span>
-      </button>
-
-      <button class="mode-button" type="button" aria-pressed="false" data-mode-toggle>
-        <span class="mode-dot" aria-hidden="true"></span>
-        <span data-i18n="mode">金屬模式</span>
-      </button>
-    </header>
-
-    <main id="main">
-      <aside class="telemetry-progress" aria-label="閱讀進度" data-i18n-aria="progressAria" data-telemetry-progress>
-        <div class="telemetry-progress-head" aria-hidden="true">
-          <svg viewBox="0 0 64 64"><use href="assets/telemetry.svg#reticle"></use></svg>
-          <span data-progress-status data-i18n="progressStatus">讀取中</span>
+<section class="platform" id="platform">
+  <canvas class="lines" aria-hidden="true"></canvas>
+  <div class="platform-head">
+    <h2 data-zh="每天更新的情報平台">An intelligence platform that updates daily</h2>
+    <p data-zh="我在現職建置並維運這個平台，用 Claude 和 Codex 一起開發。它追蹤服務美國、加拿大與墨西哥的線上博弈市場。">I built and run it in my current job, working with Claude and Codex. It follows the online gaming market in the U.S., Canada and Mexico.</p>
+  </div>
+  <div class="desk">
+    <figure class="map glass" data-lens="panel" aria-labelledby="map-title">
+      <div class="map-head">
+        <h2 id="map-title" data-zh="線上博弈法規追蹤：65 個法域">Online gaming law, tracked across 65 jurisdictions</h2>
+        <div class="filters" role="group" aria-label="Highlight by evidence" data-zh-aria="依證據等級標示">
+          <button type="button" data-tier="primary" aria-pressed="false"><i class="key k1"></i><span data-zh="一手來源">Primary source</span> <b>47</b></button>
+          <button type="button" data-tier="secondary" aria-pressed="false"><i class="key k2"></i><span data-zh="二手來源">Secondary</span> <b>18</b></button>
         </div>
-        <nav class="telemetry-progress-nav" aria-label="章節進度" data-i18n-aria="progressNavAria">
-          <a href="#impact" data-progress-link="impact"><span>01</span><b data-i18n="chapterImpact">交付儀表</b></a>
-          <a href="#governance" data-progress-link="governance"><span>02</span><b data-i18n="chapterGovernance">AI 治理</b></a>
-          <a href="#embedded" data-progress-link="embedded"><span>03</span><b data-i18n="chapterEmbedded">嵌入式 LLM</b></a>
-          <a href="#automation" data-progress-link="automation"><span>04</span><b data-i18n="chapterAutomation">自動化產線</b></a>
-          <a href="#work" data-progress-link="work"><span>05</span><b data-i18n="chapterWork">現場系統</b></a>
-          <a href="#atlas" data-progress-link="atlas"><span>06</span><b data-i18n="chapterAtlas">能力地圖</b></a>
-          <a href="#system" data-progress-link="system"><span>07</span><b data-i18n="chapterMethod">工作方式</b></a>
-          <a href="#trajectory" data-progress-link="trajectory"><span>08</span><b data-i18n="chapterTrajectory">成長軌跡</b></a>
-          <a href="#experiments" data-progress-link="experiments"><span>09</span><b data-i18n="chapterExperiments">實作探索</b></a>
-          <a href="#github" data-progress-link="github"><span>10</span><b data-i18n="chapterGithub">進一步了解</b></a>
-        </nav>
-        <div class="telemetry-progress-rail" aria-hidden="true"><i data-progress-fill></i></div>
-        <div class="telemetry-progress-readout" aria-hidden="true"><span data-progress-index>00 / 10</span><b data-progress-percent>00%</b></div>
-      </aside>
-
-      <section class="hero motion-zone" id="top" aria-labelledby="hero-title">
-        <div class="hero-grid" aria-hidden="true"></div>
-        <canvas class="hero-shader" data-hero-shader aria-hidden="true"></canvas>
-        <div class="hero-copy reveal">
-          <nav class="section-tags" aria-label="網站區段" data-i18n-aria="sectionTagsAria">
-            <a href="#impact"><span>01</span><b data-i18n="chapterImpact">交付儀表</b></a>
-            <a href="#governance"><span>02</span><b data-i18n="chapterGovernance">AI 治理</b></a>
-            <a href="#embedded"><span>03</span><b data-i18n="chapterEmbedded">嵌入式 LLM</b></a>
-            <a href="#automation"><span>04</span><b data-i18n="chapterAutomation">自動化產線</b></a>
-            <a href="#work"><span>05</span><b data-i18n="chapterWork">現場系統</b></a>
-            <a href="#atlas"><span>06</span><b data-i18n="chapterAtlas">能力地圖</b></a>
-            <a href="#system"><span>07</span><b data-i18n="chapterMethod">工作方式</b></a>
-            <a href="#trajectory"><span>08</span><b data-i18n="chapterTrajectory">成長軌跡</b></a>
-            <a href="#experiments"><span>09</span><b data-i18n="chapterExperiments">實作探索</b></a>
-            <a href="#github"><span>10</span><b data-i18n="chapterGithub">進一步了解</b></a>
-          </nav>
-          <p class="eyebrow"><span data-i18n="eyebrow">作品集 / 2026</span><span data-i18n="location">台北 · UTC+8</span></p>
-          <h1 id="hero-title" data-i18n-html="heroTitle"><span class="hero-lead">把</span><strong class="hero-focus">模糊的需求</strong><span class="hero-transition">做成</span><em class="hero-outcome">每天在跑的系統。</em></h1>
-          <p class="hero-intro" data-i18n="heroIntro">我是 Ning，FDE 團隊的 PM。我決定 AI 在部門裡怎麼用，也把模型接進大家每天在用的工具；重複的工作，我做成自己會跑的產線。程式平常也是我自己寫（和 AI 一起），說是 PM，其實比較像工程師兼 PM。</p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#impact"><span data-i18n="explore">看做了什麼</span><span aria-hidden="true">↘</span></a>
-            <a class="button button-ghost" href="https://github.com/Nyannnnning"><span data-i18n="githubProfile">去 GitHub</span><span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
-
-        <figure class="hero-portrait" data-hero-portrait role="img" aria-label="銀色太空裝甲的人物插畫" data-i18n-aria="heroPortraitAria">
-          <span class="portrait-orbit" aria-hidden="true"></span>
-          <img src="assets/hero-silver-sentinel.webp" width="962" height="1522" alt="" fetchpriority="high" decoding="async" />
-          <figcaption><span data-i18n="portraitFigure">圖像 001</span><i></i><span data-i18n="portraitCaption">現場交付 · 人在迴路</span></figcaption>
-        </figure>
-
-        <div class="radar-rig reveal">
-          <svg class="radar-rig-frame" viewBox="0 0 320 324" aria-hidden="true"><use href="assets/telemetry.svg#radar-frame"></use></svg>
-          <svg class="radar-umbilical" viewBox="0 0 180 96" aria-hidden="true"><use href="assets/telemetry.svg#umbilical"></use></svg>
-          <span class="radar-fastener fastener-nw" aria-hidden="true"></span>
-          <span class="radar-fastener fastener-se" aria-hidden="true"></span>
-          <div class="radar-rig-readout" aria-hidden="true">
-            <svg viewBox="0 0 96 32"><use href="assets/telemetry.svg#waveform"></use></svg>
-            <span>25.04°N</span><i></i><span>121.56°E</span>
-          </div>
-          <div class="system-orbit" data-reflective aria-label="從現場問題到可驗證交付的流程示意" data-i18n-aria="orbitAria">
-            <div class="orbit-meta"><span data-i18n="orbitTitle">即時交付地圖</span><span>03 / 03</span></div>
-            <div class="orbit-canvas">
-              <span class="orbit-ring ring-one"></span><span class="orbit-ring ring-two"></span><span class="orbit-ring ring-three"></span>
-              <span class="orbit-node node-input" data-i18n-html="orbitInput">現場<br />問題</span>
-              <span class="orbit-node node-ai" data-i18n-html="orbitPrototype">原型<br />整合</span>
-              <span class="orbit-node node-human" data-i18n-html="orbitReview">團隊<br />覆核</span>
-              <span class="orbit-node node-output" data-i18n-html="orbitOutput">交付<br />就緒</span>
-              <span class="orbit-core"><b>N</b><small data-i18n="orbitCore">交付</small></span>
-              <span class="orbit-pulse pulse-one"></span><span class="orbit-pulse pulse-two"></span>
-            </div>
-            <div class="orbit-log">
-              <span><i></i><span data-i18n="orbitLog1">證據已附上</span></span>
-              <span><i></i><span data-i18n="orbitLog2">風險已標記</span></span>
-              <span><i></i><span data-i18n="orbitLog3">責任有人承接</span></span>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="proof-strip" aria-label="成果摘要" data-i18n-aria="proofAria">
-        <div class="proof-item reveal"><strong data-countup="168">168</strong><span data-i18n-html="proof1">張 AI 工單<br />已交付上線</span></div>
-        <div class="proof-item reveal"><strong data-countup="50" data-suffix="+">50+</strong><span data-i18n-html="proof2">個內部 AI 代理<br />持續運作</span></div>
-        <div class="proof-item reveal"><strong data-countup="73" data-suffix="%">73%</strong><span data-i18n-html="proof3">近百人部門<br />30 天活躍率</span></div>
-        <div class="proof-item reveal"><strong data-countup="60" data-prefix="~">~60</strong><span data-i18n-html="proof4">項可上線素材<br />每小時產能</span></div>
-      </section>
-
-      <section class="principles motion-zone" aria-label="工作原則" data-i18n-aria="principlesAria">
-        <div class="marquee-track">
-          <span data-i18n="principle1">先定義問題</span><i>✦</i><span data-i18n="principle2">再選擇工具</span><i>✦</i>
-          <span data-i18n="principle3">關鍵節點人工覆核</span><i>✦</i><span data-i18n="principle4">用證據推動決策</span><i>✦</i>
-          <span data-i18n="principle1">先定義問題</span><i>✦</i><span data-i18n="principle2">再選擇工具</span><i>✦</i>
-        </div>
-      </section>
-
-      <section class="manifesto-section motion-zone" aria-labelledby="manifesto-title" data-manifesto>
-        <p class="section-index" data-i18n="manifestoIndex">00 / 一句話</p>
-        <h2 id="manifesto-title" class="manifesto-line" data-scrub-text data-i18n="manifestoLine">需求一開始通常都很亂。我的工作是把它理清楚、加上檢查點，然後讓它每天自己跑。</h2>
-        <svg class="manifesto-wire" viewBox="0 0 1200 220" aria-hidden="true">
-          <path d="M0 180 C180 180 240 60 420 60 S700 170 860 120 1080 40 1200 52" pathLength="1" />
-          <path d="M0 200 C220 200 300 110 470 110 S760 200 900 160 1100 90 1200 96" pathLength="1" />
-        </svg>
-        <p class="demo-note"><span class="demo-tag" data-i18n="demoTag">去敏改編案例</span><span data-i18n="demoNote">這頁的示範都改編自真實工作：主題、品牌、產品和素材換成虛構的，流程、檢查點、分工和量到的數字照實。</span></p>
-      </section>
-
-      <section class="impact-section section-shell" id="impact" aria-labelledby="impact-title" data-chapter-frame data-folio="01 — 2026">
-        <div class="chapter-register" aria-hidden="true"><span>01</span><svg class="telemetry-glyph" viewBox="0 0 64 64"><use href="assets/telemetry.svg#calibration"></use></svg><i></i><b data-i18n="chapterImpact">交付儀表</b><small>NING / 2026</small></div>
-        <div class="section-heading reveal">
-          <p class="section-index" data-i18n="impactIndex">01 / 交付儀表</p>
-          <h2 id="impact-title" data-i18n-html="impactTitle"><span class="section-lead">做出來不算數</span><strong class="section-focus">有人每天在用才算。</strong></h2>
-          <p class="editorial-intro" data-i18n="impactIntro">這個部門快一百人。下面的數字都是從工單系統和實際產出算出來的，只放總數，沒有個人或客戶資料。</p>
-        </div>
-
-        <div class="impact-console reveal" data-reflective>
-          <div class="impact-readouts">
-            <div class="impact-readout"><small data-i18n="impactTickets">已交付工單</small><strong data-countup="168">168</strong><span data-i18n="impactTicketsNote">已結束或已上線</span></div>
-            <div class="impact-readout"><small data-i18n="impactAgents">內部 AI 代理上線</small><strong data-countup="50" data-suffix="+">50+</strong><span data-i18n="impactAgentsNote">只算新代理，不算二期與修復</span></div>
-            <div class="impact-readout"><small data-i18n="impactActive">30 天活躍率</small><strong data-countup="73" data-suffix="%">73%</strong><span data-i18n="impactActiveNote">近百人部門</span></div>
-            <div class="impact-readout"><small data-i18n="impactInitiatives">追蹤中的 AI 專案</small><strong data-countup="28">28</strong><span data-i18n="impactInitiativesNote">成熟度 · 負責人 · KPI</span></div>
-          </div>
-
-          <figure class="ticket-ring" aria-labelledby="ticket-ring-caption">
-            <div class="ring-wrap">
-            <svg viewBox="0 0 220 220" role="img" aria-labelledby="ticket-ring-caption">
-              <circle class="ring-track" cx="110" cy="110" r="84" />
-              <circle class="ring-seg seg-done" cx="110" cy="110" r="84" pathLength="183" stroke-dasharray="168 15" stroke-dashoffset="0" data-ring-seg="done" tabindex="0" />
-              <circle class="ring-seg seg-active" cx="110" cy="110" r="84" pathLength="183" stroke-dasharray="9 174" stroke-dashoffset="-168" data-ring-seg="active" tabindex="0" />
-              <circle class="ring-seg seg-hold" cx="110" cy="110" r="84" pathLength="183" stroke-dasharray="2 181" stroke-dashoffset="-177" data-ring-seg="hold" tabindex="0" />
-              <circle class="ring-seg seg-rejected" cx="110" cy="110" r="84" pathLength="183" stroke-dasharray="4 179" stroke-dashoffset="-179" data-ring-seg="rejected" tabindex="0" />
-              <g class="ring-ticks"><path d="M110 14v8M110 198v8M14 110h8M198 110h8" /></g>
-            </svg>
-            <div class="ring-center" aria-live="polite"><b data-ring-value>168</b><small data-ring-label data-i18n="ringDone">已交付</small></div>
-            </div>
-            
-            <figcaption id="ticket-ring-caption">
-              <span data-i18n="ringCaption">工單狀態 · 共 183 張</span>
-              <ul class="ring-legend">
-                <li data-ring-key="done"><i class="key-done"></i><span data-i18n="ringDone">已交付</span><b>168</b></li>
-                <li data-ring-key="active"><i class="key-active"></i><span data-i18n="ringActive">進行中 / 待驗證</span><b>9</b></li>
-                <li data-ring-key="hold"><i class="key-hold"></i><span data-i18n="ringHold">擱置</span><b>2</b></li>
-                <li data-ring-key="rejected"><i class="key-rejected"></i><span data-i18n="ringRejected">評估後不做</span><b>4</b></li>
-              </ul>
-            </figcaption>
-          </figure>
-
-          <div class="agent-registry">
-            <p class="capability-title" data-i18n="registryTitle">代理類型（點選查看範例）</p>
-            <div class="registry-chips" role="tablist" aria-label="代理類型" data-i18n-aria="registryAria">
-              <button type="button" role="tab" aria-selected="true" data-registry="data"><span data-i18n="regData">數據查找</span></button>
-              <button type="button" role="tab" aria-selected="false" data-registry="report"><span data-i18n="regReport">日報與摘要</span></button>
-              <button type="button" role="tab" aria-selected="false" data-registry="creative"><span data-i18n="regCreative">美術與內容</span></button>
-              <button type="button" role="tab" aria-selected="false" data-registry="pm"><span data-i18n="regPm">需求與專案管理</span></button>
-              <button type="button" role="tab" aria-selected="false" data-registry="ops"><span data-i18n="regOps">營運與監控</span></button>
-            </div>
-            <div class="registry-panel" aria-live="polite">
-              <p data-registry-text data-i18n="regDataText">讓各組用一句話查營收、留存與活動數據，不用再等人工撈資料。</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="governance-section chapter-inverse" id="governance" aria-labelledby="governance-title" data-chapter-frame data-folio="02 — 2026">
-        <svg class="topo" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none">
-          <path d="M-40 140 C160 60 320 220 520 150 S860 40 1240 170" /><path d="M-40 190 C170 110 330 270 530 200 S870 90 1240 220" />
-          <path d="M-40 250 C180 170 340 330 540 260 S880 150 1240 280" /><path d="M120 520 C220 420 420 440 460 540 S300 700 180 640 S60 600 120 520Z" />
-          <path d="M160 540 C230 470 380 480 410 550 S290 660 200 620 S120 590 160 540Z" /><path d="M200 555 C250 515 340 520 360 560 S280 620 225 600 S175 585 200 555Z" />
-          <path d="M760 520 C880 440 1080 470 1110 580 S940 760 820 700 S690 610 760 520Z" /><path d="M800 545 C890 490 1040 510 1060 590 S930 710 840 670 S750 610 800 545Z" />
-          <path d="M-40 720 C200 650 420 780 640 720 S1000 640 1240 730" /></g></svg>
-        <div class="chapter-register" aria-hidden="true"><span>02</span><svg class="telemetry-glyph" viewBox="0 0 64 64"><use href="assets/telemetry.svg#reticle"></use></svg><i></i><b data-i18n="chapterGovernance">AI 治理</b><small>NING / 2026</small></div>
-        <div class="section-shell">
-          <div class="section-heading light reveal">
-            <p class="section-index" data-i18n="govIndex">02 / AI 治理</p>
-            <h2 id="governance-title" data-i18n-html="govTitle"><span class="section-lead">代理可以整晚工作</span><strong class="section-focus">最後一步還是要人簽。</strong></h2>
-            <p class="editorial-intro" data-i18n="govIntro">代理會寫程式、合併、部署。每個動作照「出錯會有多大影響」分流：改壞了能還原的，自動放行；碰到正式環境的，一定等人看過。</p>
-          </div>
-
-          <div class="gate-lab reveal" data-gate-lab>
-            <div class="gate-actions" role="radiogroup" aria-label="選擇一個代理動作" data-i18n-aria="gateAria">
-              <p class="capability-title" data-i18n="gatePick">選一個代理要做的動作</p>
-              <button type="button" role="radio" aria-checked="true" data-gate-action="draft"><b data-i18n="gateDraft">修改草稿與文件</b><small data-i18n="gateDraftHint">可逆 · 只影響自己</small></button>
-              <button type="button" role="radio" aria-checked="false" data-gate-action="merge"><b data-i18n="gateMerge">合併到主線並部署開發環境</b><small data-i18n="gateMergeHint">可回復 · 影響團隊</small></button>
-              <button type="button" role="radio" aria-checked="false" data-gate-action="prod"><b data-i18n="gateProd">部署到正式環境</b><small data-i18n="gateProdHint">影響使用者</small></button>
-              <button type="button" role="radio" aria-checked="false" data-gate-action="delete"><b data-i18n="gateDelete">刪除資料或對外發送</b><small data-i18n="gateDeleteHint">不可逆</small></button>
-            </div>
-            <div class="gate-track" aria-live="polite">
-              <ol class="gate-lanes">
-                <li data-gate="tests"><span>G1</span><b data-i18n="gTests">驗收測試</b><small data-i18n="gTestsHint">單元 · 端對端 · 驗收腳本</small><i></i></li>
-                <li data-gate="secrets"><span>G2</span><b data-i18n="gSecrets">密鑰掃描</b><small data-i18n="gSecretsHint">金鑰、帳密、內部位址不得進版本庫</small><i></i></li>
-                <li data-gate="review"><span>G3</span><b data-i18n="gReview">跨模型審查</b><small data-i18n="gReviewHint">另一家模型對抗審查，審查者不能是施工者</small><i></i></li>
-                <li data-gate="human"><span>G4</span><b data-i18n="gHuman">人工核准</b><small data-i18n="gHumanHint">每天早上一份建議報告，一次批准</small><i></i></li>
-              </ol>
-              <div class="gate-verdict"><span data-i18n="gateVerdictLabel">結果</span><b data-gate-verdict data-i18n="verdictDraft">自動放行，留下紀錄</b></div>
-            </div>
-          </div>
-
-          <div class="warroom reveal" data-warroom data-reflective>
-            <div class="warroom-head">
-              <span class="status-live"><span data-i18n="warroomTitle">戰情室 · 代理即時面板</span></span>
-              <span class="demo-tag" data-i18n="demoTag">去敏改編案例</span>
-              <button type="button" class="warroom-replay" data-warroom-replay data-i18n="wrPlay">重播</button>
-            </div>
-            <p class="warroom-scenario"><b data-i18n="warroomSim">改編情境：GPU 出口管制研究</b><span data-i18n="wrScenarioText">電子業客戶要在 48 小時內知道：新一輪 GPU 出口管制影響哪些料號、哪些出貨要停。（真實專案換成虛構主題，面板欄位與代理分工照實。）</span></p>
-            <div class="warroom-grid" data-warroom-rows></div>
-            <div class="warroom-log" data-warroom-log aria-live="off"></div>
-            <dl class="warroom-facts">
-              <div><dt data-i18n="wrSource">資料來源</dt><dd data-i18n="wrSourceText">工作階段紀錄 · 子代理事件 · 自報進度</dd></div>
-              <div><dt data-i18n="wrShows">顯示</dt><dd data-i18n="wrShowsText">模型 · 進度 · 預估完成 · 顧問呼叫</dd></div>
-              <div><dt data-i18n="wrWhy">目的</dt><dd data-i18n="wrWhyText">平行工作看得見，才管得住</dd></div>
-            </dl>
-          </div>
-          <div class="wr-arch reveal">
-            <div class="wr-arch-head">
-              <p class="capability-title" data-i18n="wraTitle">戰情室怎麼運作</p>
-              <p data-i18n="wraDesc">這是一個真的在用的工具，跑在我自己的電腦上，不改任何代理程式本身。資料都從代理留下的紀錄讀出來。</p>
-            </div>
-            <ol class="wr-arch-steps">
-              <li><span>01</span><b data-i18n="wra1">讀紀錄</b><small data-i18n="wra1h">每個工作階段的對話紀錄、子代理的紀錄檔、存活登記</small></li>
-              <li><span>02</span><b data-i18n="wra2">掛事件</b><small data-i18n="wra2h">七個事件掛鉤，子代理開始和結束都會自動回報</small></li>
-              <li><span>03</span><b data-i18n="wra3">上面板</b><small data-i18n="wra3h">每個代理的模型、進度、預估完成、用量和顧問呼叫</small></li>
-              <li><span>04</span><b data-i18n="wra4">修復分流</b><small data-i18n="wra4h">失敗先過規則，再查累積的約束，最後才問決策模型要重試、換方法還是交給人</small></li>
-            </ol>
-            <dl class="wr-arch-facts">
-              <div><dt>6 / 9</dt><dd data-i18n="wraf1">影子模式下，決策模型和人的判斷一致</dd></div>
-              <div><dt>239 ms</dt><dd data-i18n="wraf2">決策模型的中位回應時間，零錯誤</dd></div>
-              <div><dt data-i18n="wraf3t">每晚</dt><dd data-i18n="wraf3">從「失敗→成功」的配對裡收新的約束</dd></div>
-            </dl>
-          </div>
-
-        </div>
-      </section>
-
-      <section class="embedded-section section-shell" id="embedded" aria-labelledby="embedded-title" data-chapter-frame data-folio="03 — 2026">
-        <div class="chapter-register" aria-hidden="true"><span>03</span><svg class="telemetry-glyph telemetry-nodes" viewBox="0 0 96 48"><use href="assets/telemetry.svg#nodes"></use></svg><i></i><b data-i18n="chapterEmbedded">嵌入式 LLM</b><small>NING / 2026</small></div>
-        <div class="section-heading reveal">
-          <p class="section-index" data-i18n="embIndex">03 / 嵌入式 LLM</p>
-          <h2 id="embedded-title" data-i18n-html="embTitle"><span class="section-lead">把模型</span><strong class="section-focus">裝進真的在用的工具。</strong></h2>
-          <p class="editorial-intro" data-i18n="embIntro">兩個例子。企劃打一段話，就能玩到遊戲原型；機密合約只在公司機房裡給模型讀。</p>
-        </div>
-
-        <article class="platform-lab reveal" data-reflective data-platform>
-          <div class="platform-copy">
-            <div class="case-labels"><span class="demo-tag" data-i18n="demoTag">去敏改編案例</span><span data-i18n="platLabel1">雲端串流共編平台</span><span data-i18n="platLabel2">公司資安規範</span><span>2026</span></div>
-            <h3 data-i18n-html="platTitle">對話即<br />原型</h3>
-            <p data-i18n="platDesc">一個雲端串流共編平台。企劃用打字或拖拉描述一台遊戲，代理拿公司的模型和設計知識庫排出計畫，每次建置前先檢查、鎖版，再放進隔離環境建置和預覽。整個工作區只用畫面串流給使用者，照公司資安規範，程式碼和資料庫都不能私自匯出，也不能拿去蒸餾模型。</p>
-            <div class="platform-detail" aria-live="polite">
-              <span data-platform-index>01 / 06</span>
-              <b data-platform-title data-i18n="plat1">描述需求</b>
-              <p data-platform-text data-i18n="plat1Text">企劃輸入：「做一台茶飲店主題的消除遊戲，三種特色道具，直式手機版面。」</p>
-            </div>
-            <dl class="case-facts">
-              <div><dt data-i18n="platFact1">決策</dt><dd data-i18n="platFact1Text">106 條編號決策紀錄</dd></div>
-              <div><dt data-i18n="platFact2">資安</dt><dd data-i18n="platFact2Text">只串流畫面；程式碼和資料庫不能匯出、不能蒸餾</dd></div>
-              <div><dt data-i18n="platFact3">晉級</dt><dd data-i18n="platFact3Text">開發 → 測試 → 正式，需決策編號</dd></div>
-            </dl>
-          </div>
-          <div class="platform-flow">
-            <svg class="platform-wires" viewBox="0 0 520 520" aria-hidden="true">
-              <path d="M150 52 V468" pathLength="1" />
-              <path d="M300 138 C390 138 420 200 420 262 S390 386 300 386" pathLength="1" class="kb-wire" />
-            </svg>
-            <ol class="platform-steps">
-              <li><button type="button" data-platform-step="0" aria-pressed="true"><span>01</span><b data-i18n="plat1">描述需求</b></button></li>
-              <li><button type="button" data-platform-step="1" aria-pressed="false"><span>02</span><b data-i18n="plat2">代理規劃</b></button></li>
-              <li><button type="button" data-platform-step="2" aria-pressed="false"><span>03</span><b data-i18n="plat3">工具驗證</b></button></li>
-              <li><button type="button" data-platform-step="3" aria-pressed="false"><span>04</span><b data-i18n="plat4">不可變清單</b></button></li>
-              <li><button type="button" data-platform-step="4" aria-pressed="false"><span>05</span><b data-i18n="plat5">隔離建置測試</b></button></li>
-              <li><button type="button" data-platform-step="5" aria-pressed="false"><span>06</span><b data-i18n="plat6">即時預覽</b></button></li>
-            </ol>
-            <div class="kb-node"><span>KB</span><b data-i18n="kbNode">設計知識庫</b><small data-i18n="kbNodeHint">玩法 · 美術 · 動效</small></div>
-          </div>
-        </article>
-
-
-        <article class="cicd-lab reveal" data-cicd>
-          <div class="cicd-head">
-            <div class="case-labels"><span class="demo-tag" data-i18n="demoTag">去敏改編案例</span><span data-i18n="cicdLabel1">CI/CD</span><span data-i18n="cicdLabel2">多環境</span><span>2026</span></div>
-            <h3 data-i18n-html="cicdTitle">一句話到上線，<br />中間有幾道關</h3>
-            <p data-i18n="cicdDesc">這個雲端串流共編平台是一整套服務，不是一支腳本。代理改的每一行程式都走同一條管線：先過閘門，再合併、建映像，從開發環境一路晉級到正式環境。設計資料走另一條路，進知識庫前先隔離、拆解、讓人看過；進去之後也只能在平台裡用，不能整包帶走。</p>
-            <div class="cicd-controls">
-              <button type="button" class="cicd-play" data-cicd-play data-i18n="cicdPlay">跑一次</button>
-              <div class="seg" role="radiogroup" aria-label="管線" data-i18n-aria="cicdLaneAria">
-                <button type="button" role="radio" aria-checked="true" data-cicd-lane="code"><span data-i18n="cicdLaneCode">程式變更</span></button>
-                <button type="button" role="radio" aria-checked="false" data-cicd-lane="kb"><span data-i18n="cicdLaneKb">設計資料進庫</span></button>
-              </div>
-            </div>
-          </div>
-          <div class="cicd-track">
-            <ol class="cicd-stages" data-cicd-stages="code">
-              <li data-stage="0"><span>01</span><b data-i18n="cs1">監工派工</b><small data-i18n="cs1h">每兩小時一班，同時最多四個代理</small></li>
-              <li data-stage="1"><span>02</span><b data-i18n="cs2">隔離分支施工</b><small data-i18n="cs2h">每個代理一個工作樹，不碰共用目錄</small></li>
-              <li data-stage="2" class="gate"><span>G</span><b data-i18n="cs3">三道閘門</b><small data-i18n="cs3h">驗收測試 · 密鑰掃描 · 跨模型審查</small></li>
-              <li data-stage="3"><span>04</span><b data-i18n="cs4">合併主線、建映像</b><small data-i18n="cs4h">建一次，之後每個環境用同一份</small></li>
-              <li data-stage="4" class="env dev"><span>DEV</span><b data-i18n="cs5">開發環境</b><small data-i18n="cs5h">自動部署，監工可以自己做</small></li>
-              <li data-stage="5" class="env test"><span>TEST</span><b data-i18n="cs6">測試環境</b><small data-i18n="cs6h">要有決策編號才能晉級</small></li>
-              <li data-stage="6" class="env prod"><span>PROD</span><b data-i18n="cs7">正式環境</b><small data-i18n="cs7h">決策編號＋人在早上的報告裡核准</small></li>
-            </ol>
-            <ol class="cicd-stages" data-cicd-stages="kb" hidden>
-              <li data-stage="0"><span>01</span><b data-i18n="ks1">上傳</b><small data-i18n="ks1h">企劃丟進規格、美術、動效檔</small></li>
-              <li data-stage="1" class="gate"><span>G</span><b data-i18n="ks2">隔離區</b><small data-i18n="ks2h">先掃毒、驗格式，不直接進系統</small></li>
-              <li data-stage="2"><span>03</span><b data-i18n="ks3">拆解</b><small data-i18n="ks3h">工作流引擎把檔案拆成玩法、版面、素材</small></li>
-              <li data-stage="3" class="gate"><span>G</span><b data-i18n="ks4">人工審核</b><small data-i18n="ks4h">拆錯的退回，對的才放行</small></li>
-              <li data-stage="4" class="env prod"><span>KB</span><b data-i18n="ks5">發布到知識庫</b><small data-i18n="ks5h">本體論＋向量檢索，只在平台內查得到，不開放匯出</small></li>
-            </ol>
-            <div class="cicd-log" aria-live="polite"><span data-cicd-clock>00:00</span><b data-cicd-msg data-i18n="cicdIdle">按「跑一次」，看一個變更怎麼走完</b></div>
-          </div>
-          <dl class="cicd-facts">
-            <div><dt>106</dt><dd data-i18n="cf1">條編號決策紀錄</dd></div>
-            <div><dt>12</dt><dd data-i18n="cf2">個容器化服務</dd></div>
-            <div><dt>3</dt><dd data-i18n="cf3">條沙盒路線（資料、建置、預覽）</dd></div>
-            <div><dt>1</dt><dd data-i18n="cf4">份映像，從開發晉級到正式</dd></div>
-          </dl>
-        </article>
-
-        <article class="boundary-lab reveal" data-reflective data-boundary>
-          <div class="boundary-copy">
-            <div class="case-labels"><span class="demo-tag" data-i18n="demoTag">去敏改編案例</span><span data-i18n="bndLabel1">地端模型</span><span data-i18n="bndLabel2">資料邊界</span><span>2026</span></div>
-            <h3 data-i18n-html="bndTitle">機密不出<br />機房</h3>
-            <p data-i18n="bndDesc">商務助手幫忙整理合約、提醒和團隊任務，模型跑在公司自己的 GPU 伺服器上。雲端模型只在開發時幫忙，而且只看合成資料；真的合約由使用者自己匯入。</p>
-            <div class="boundary-toggle" role="group" aria-label="切換檢視" data-i18n-aria="bndToggleAria">
-              <button type="button" aria-pressed="true" data-boundary-view="inside" data-i18n="bndInside">機房內</button>
-              <button type="button" aria-pressed="false" data-boundary-view="cross" data-i18n="bndCross">什麼能出去？</button>
-            </div>
-            <dl class="case-facts">
-              <div><dt data-i18n="bndFact1">選型</dt><dd data-i18n="bndFact1Text">合成合約評測：欄位正確率 98.3%</dd></div>
-              <div><dt data-i18n="bndFact2">確認</dt><dd data-i18n="bndFact2Text">每個欄位附原文頁碼，由人確認</dd></div>
-              <div><dt data-i18n="bndFact3">稽核</dt><dd data-i18n="bndFact3Text">雜湊鏈稽核紀錄 · 雙因素登入</dd></div>
-            </dl>
-          </div>
-          <div class="boundary-map" data-boundary-map>
-            <div class="boundary-zone">
-              <span class="zone-label" data-i18n="bndZone">公司內網</span>
-              <span class="b-node n-llm"><b data-i18n="bndLlm">地端模型</b><small>GPU</small></span>
-              <span class="b-node n-docs"><b data-i18n="bndDocs">合約與文件</b><small data-i18n="bndDocsHint">只在內網</small></span>
-              <span class="b-node n-app"><b data-i18n="bndApp">商務助手</b><small data-i18n="bndAppHint">看板 · 提醒 · 任務</small></span>
-              <span class="b-node n-team"><b data-i18n="bndTeam">團隊</b><small data-i18n="bndTeamHint">角色權限</small></span>
-            </div>
-            <div class="boundary-out">
-              <span class="b-node n-cloud"><b data-i18n="bndCloud">雲端開發代理</b><small data-i18n="bndCloudHint">只看合成資料</small></span>
-              <span class="b-node n-push"><b data-i18n="bndPush">推播</b><small data-i18n="bndPushHint">只送提示，不送內容</small></span>
-            </div>
-            <div class="contract-card" aria-label="示範合約（合成資料）" data-i18n-aria="bndSample">
-              <small data-i18n="bndSample">示範合約（合成資料）</small>
-              <b data-i18n="bndSampleTitle">記憶體模組供貨合約</b>
-              <dl>
-                <div><dt data-i18n="bndF1">對方</dt><dd data-i18n="bndF1v">示範電子股份有限公司</dd></div>
-                <div><dt data-i18n="bndF2">到期</dt><dd data-i18n="bndF2v">2027-03-31 · 自動續約</dd></div>
-                <div><dt data-i18n="bndF3">提醒</dt><dd data-i18n="bndF3v">到期前 60 天建立續約任務</dd></div>
-                <div><dt data-i18n="bndF4">出處</dt><dd data-i18n="bndF4v">第 4 頁 · 第 7.2 條</dd></div>
-              </dl>
-            </div>
-            <ul class="boundary-rules">
-              <li class="rule-ok" data-i18n="bndRule1">提醒文字可以出去</li>
-              <li class="rule-ok" data-i18n="bndRule2">彙總評測分數可以出去</li>
-              <li class="rule-block" data-i18n="bndRule3">合約內容不出去</li>
-              <li class="rule-block" data-i18n="bndRule4">原始檔案不出去</li>
-            </ul>
-          </div>
-        </article>
-      </section>
-
-      <section class="automation-section section-shell" id="automation" aria-labelledby="automation-title" data-chapter-frame data-folio="04 — 2026">
-        <div class="chapter-register" aria-hidden="true"><span>04</span><svg class="telemetry-glyph telemetry-waveform" viewBox="0 0 96 32"><use href="assets/telemetry.svg#waveform"></use></svg><i></i><b data-i18n="chapterAutomation">自動化產線</b><small>NING / 2026</small></div>
-        <div class="section-heading reveal">
-          <p class="section-index" data-i18n="autoIndex">04 / 自動化產線</p>
-          <h2 id="automation-title" data-i18n-html="autoTitle"><span class="section-lead">以前發外包的</span><strong class="section-focus">現在每天自己跑。</strong></h2>
-          <p class="editorial-intro" data-i18n="autoIntro">行銷素材以前都發外包。現在從開單到交件走同一條產線：四個品牌、兩個月、一千四百多項，營運照編號直接提修改。</p>
-        </div>
-
-        <article class="exploded-lab reveal" data-exploded>
-          <div class="exploded-copy">
-            <div class="case-labels"><span data-i18n="expLabel1">素材產線</span><span data-i18n="expLabel2">多代理 QA</span><span>2026</span></div>
-            <h3 data-i18n-html="expTitle">一條產線<br />拆開來看</h3>
-            <p data-i18n="expDesc">往下捲，產線會一層層拆開。每層有自己的檢查，哪一項失敗就只退回那一層，不用整批重跑。</p>
-          </div>
-          <div class="exploded-stack" data-exploded-stack>
-            <div class="plate" style="--i:0"><span>L1</span><b data-i18n="pl1">工單匯入</b><small data-i18n="pl1Hint">表格 → 編號 → 每個尺寸一項</small></div>
-            <div class="plate" style="--i:1"><span>L2</span><b data-i18n="pl2">參照檢索</b><small data-i18n="pl2Hint">7,500+ 份歷史設計檔建立索引與標籤</small></div>
-            <div class="plate" style="--i:2"><span>L3</span><b data-i18n="pl3">場景生成</b><small data-i18n="pl3Hint">主體與場景一起生成，不貼去背圖</small></div>
-            <div class="plate" style="--i:3"><span>L4</span><b data-i18n="pl4">版型組裝</b><small data-i18n="pl4Hint">影像軟體自動化 · 品牌字型 · 多尺寸</small></div>
-            <div class="plate" style="--i:4"><span>L5</span><b data-i18n="pl5">多代理 QA</b><small data-i18n="pl5Hint">對比、裁切、字距，三個代理看圖複查</small></div>
-            <div class="plate" style="--i:5"><span>L6</span><b data-i18n="pl6">審查與交件</b><small data-i18n="pl6Hint">審查頁 · 依編號回饋 · 修改版留存</small></div>
-          </div>
-        </article>
-
-        <div class="banner-studio reveal" data-banner-studio>
-          <div class="banner-studio-head">
-            <div>
-              <span class="demo-tag" data-i18n="demoTag">去敏改編案例</span>
-              <h3 data-i18n="bnTitle">同一條產線，換一個產品</h3>
-              <p data-i18n="bnDesc">真實工單換成虛構產品：同一套版型規則，做三種產品、三種尺寸。字和背景不撞色，主體在哪個尺寸都不會被切到。</p>
-            </div>
-            <div class="banner-controls">
-              <div class="seg" role="radiogroup" aria-label="選擇產品" data-i18n-aria="bnProductAria">
-                <button type="button" role="radio" aria-checked="false" data-banner-product="tp"><span data-i18n="bnToothpaste">牙膏</span></button>
-                <button type="button" role="radio" aria-checked="false" data-banner-product="al"><span data-i18n="bnAlbum">音樂專輯</span></button>
-                <button type="button" role="radio" aria-checked="true" data-banner-product="gm"><span data-i18n="bnGame">電玩</span></button>
-              </div>
-              <div class="seg" role="radiogroup" aria-label="選擇尺寸" data-i18n-aria="bnSizeAria">
-                <button type="button" role="radio" aria-checked="true" data-banner-size="wide">1200×628</button>
-                <button type="button" role="radio" aria-checked="false" data-banner-size="square">1080×1080</button>
-                <button type="button" role="radio" aria-checked="false" data-banner-size="story">1080×1920</button>
-              </div>
-            </div>
-          </div>
-          <div class="banner-stage">
-            <div class="banner" data-banner data-product="gm" data-size="wide">
-              <img class="banner-img" data-banner-img src="assets/demo/gm-wide.webp?v=3" width="1280" height="720" alt="" loading="lazy" decoding="async" />
-              <div class="banner-copy">
-                <span class="banner-ribbon" data-banner-ribbon data-i18n="bnGmRibbon">開放測試 12.05 → 12.19</span>
-                <small data-banner-eyebrow data-i18n="bnGmEyebrow">STEEL FRONTIER</small>
-                <strong data-banner-head data-i18n="bnGmHead">鋼鐵星域</strong>
-                <span data-banner-sub data-i18n="bnGmSub">登入七天，送傳說機甲外觀</span>
-                <em data-banner-cta data-i18n="bnGmCta">免費下載</em>
-                <span class="banner-plat" data-banner-plat data-i18n="bnGmPlat">PC · 主機 · 行動裝置</span>
-              </div>
-              <i class="safe-frame" aria-hidden="true"></i>
-            </div>
-            <ul class="banner-qa" aria-label="QA">
-              <li><span data-i18n="bnQa1">對比</span><b data-banner-contrast>—</b></li>
-              <li><span data-i18n="bnQa2">安全區</span><b data-banner-safe>—</b></li>
-              <li><span data-i18n="bnQa3">字級</span><b data-banner-type>—</b></li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="throughput-lab reveal" data-reflective data-throughput>
-          <div class="throughput-copy">
-            <p class="capability-title" data-i18n="tpTitle">產能試算</p>
-            <h3><span data-tp-rate>60</span><small data-i18n="tpUnit">項 / 小時</small></h3>
-            <p data-i18n="tpDesc">用實際工作時間算的：第一個月一小時大約 47 項，工具順了之後第二個月大約 84 項，平均約 60。時間裡包含生成、組裝、檢查和修改。</p>
-          </div>
-          <div class="throughput-controls">
-            <label for="tp-volume"><span data-i18n="tpVolume">一個月的交付項目</span><b data-tp-volume-out>800</b></label>
-            <input id="tp-volume" type="range" min="100" max="1500" step="50" value="800" data-tp-volume />
-            <div class="tp-modes" role="radiogroup" aria-label="產能情境" data-i18n-aria="tpModesAria">
-              <button type="button" role="radio" aria-checked="false" data-tp-mode="47"><span data-i18n="tpFirst">第一個月</span><b>47/h</b></button>
-              <button type="button" role="radio" aria-checked="true" data-tp-mode="60"><span data-i18n="tpAvg">平均</span><b>60/h</b></button>
-              <button type="button" role="radio" aria-checked="false" data-tp-mode="84"><span data-i18n="tpMature">成熟後</span><b>84/h</b></button>
-            </div>
-            <div class="tp-result">
-              <div><small data-i18n="tpHours">需要的工作時間</small><strong><span data-tp-hours>13.3</span><em data-i18n="tpHoursUnit">小時</em></strong></div>
-              <div class="tp-bar" aria-hidden="true"><i data-tp-bar></i></div>
-              <p data-i18n="tpNote">兩個月一共 1,421 項，實際作業時間大約 22.6 小時。</p>
-            </div>
-          </div>
-        </div>
-
-
-        <article class="audio-lab reveal" data-audio>
-          <div class="audio-copy">
-            <div class="case-labels"><span class="demo-tag" data-i18n="demoTag">去敏改編案例</span><span data-i18n="auLabel1">音樂 · 音效 · 配音</span><span data-i18n="auLabel2">量測閘門</span><span>2026</span></div>
-            <h3 data-i18n-html="auTitle">每個聲音<br />都要說得出理由</h3>
-            <p data-i18n="auDesc">聲音代理不是在某個時間點隨便放一個音效。它從遊戲規格推出聲音清單，每個聲音先寫清楚功能、事件和數字目標，再決定用素材庫、合成還是生成，做完量測，不合格就退回重做，最後讓人盲測試聽。</p>
-            <dl class="case-facts">
-              <div><dt data-i18n="auF1">知識庫</dt><dd data-i18n="auF1t">308 張卡：理論、數字、案例、工具</dd></div>
-              <div><dt data-i18n="auF2">素材</dt><dd data-i18n="auF2t">先找公司約 30 萬個音效，找不到才生成</dd></div>
-              <div><dt data-i18n="auF3">驗收</dt><dd data-i18n="auF3t">量測閘門 · 手機喇叭模擬 · 盲測試聽</dd></div>
-            </dl>
-          </div>
-          <div class="audio-viewer">
-            <div class="seg" role="radiogroup" aria-label="選一個遊戲事件" data-i18n-aria="auPickAria">
-              <button type="button" role="radio" aria-checked="true" data-audio-ev="stop"><span data-i18n="auEvStop">停輪</span></button>
-              <button type="button" role="radio" aria-checked="false" data-audio-ev="land"><span data-i18n="auEvLand">Wild 落定</span></button>
-              <button type="button" role="radio" aria-checked="false" data-audio-ev="win"><span data-i18n="auEvWin">大獎</span></button>
-            </div>
-            <div class="audio-meter" aria-hidden="true">
-              <div class="meter-scale"><span>−10</span><span>0</span><span>+10</span><span>+15 LU</span></div>
-              <div class="meter-bar"><i class="meter-bgm"></i><i class="meter-sfx" data-audio-meter></i></div>
-              <small data-i18n="auMeterNote">相對背景音樂的響度（自家實測）</small>
-            </div>
-            <ol class="audio-chain" data-audio-chain>
-              <li><span>L1</span><b data-i18n="auL1">功能</b><em data-audio-f="fn"></em></li>
-              <li><span>L2</span><b data-i18n="auL2">事件與優先權</b><em data-audio-f="pri"></em></li>
-              <li><span>L3</span><b data-i18n="auL3">聲學目標</b><em data-audio-f="target"></em></li>
-              <li><span>L4</span><b data-i18n="auL4">怎麼做</b><em data-audio-f="make"></em></li>
-              <li><span>L5</span><b data-i18n="auL5">混音</b><em data-audio-f="mix"></em></li>
-              <li><span>L6</span><b data-i18n="auL6">驗收</b><em data-audio-f="qa"></em></li>
-            </ol>
-          </div>
-        </article>
-
-        <article class="frames-lab reveal" data-reflective data-frames>
-          <div class="frames-copy">
-            <div class="case-labels"><span class="demo-tag" data-i18n="demoTag">去敏改編案例</span><span data-i18n="frLabel1">影片廣告</span><span data-i18n="frLabel2">逐格拆解</span><span>2026</span></div>
-            <h3 data-i18n-html="frTitle">580 支廣告<br />逐格拆開</h3>
-            <p data-i18n="frDesc">把已經上線的廣告一格一格拆成事件：開場鉤子、轉輪、差一點、大獎、結尾卡，再對上人物的反應。開新片前，可以先查「大獎前人物通常在幹嘛」。</p>
-            <dl class="case-facts">
-              <div><dt data-i18n="frFact1">規模</dt><dd data-i18n="frFact1Text">580+ 支母版 · 46,000+ 個標記物件</dd></div>
-              <div><dt data-i18n="frFact2">抽查</dt><dd data-i18n="frFact2Text">事件起點 86% · 配對 92%</dd></div>
-              <div><dt data-i18n="frFact3">邊界</dt><dd data-i18n="frFact3Text">表情只用大類，不進細部統計</dd></div>
-            </dl>
-          </div>
-          <div class="frames-viewer">
-            <div class="frames-stage"><img data-frames-main src="assets/demo/frame-1.webp" width="540" height="960" alt="" loading="lazy" decoding="async" /><span class="frames-rec" aria-hidden="true">REC</span></div>
-            <div class="frames-strip" data-frames-strip aria-hidden="true"></div>
-            <div class="frames-scrubber">
-              <input type="range" min="0" max="300" value="0" step="1" aria-label="影片時間軸" data-i18n-aria="frScrubAria" data-frames-scrub />
-              <div class="frames-events" data-frames-events></div>
-            </div>
-            <div class="frames-readout" aria-live="polite"><span data-frames-time>00.0s</span><b data-frames-event data-i18n="evHook">鉤子</b><small data-frames-react data-i18n="reHook">人物：直視鏡頭、拋出問題</small></div>
-          </div>
-        </article>
-      </section>
-
-      <section class="work-section section-shell" id="work" aria-labelledby="work-title" data-chapter-frame data-folio="05 — 2026">
-        <div class="chapter-register" aria-hidden="true"><span>05</span><svg class="telemetry-glyph" viewBox="0 0 64 64"><use href="assets/telemetry.svg#reticle"></use></svg><i></i><b data-i18n="chapterWork">現場系統</b><small>NING / 2026</small></div>
-        <div class="section-heading reveal">
-          <p class="section-index" data-i18n="workIndex">05 / 現場系統</p>
-          <h2 id="work-title" data-i18n-html="workTitle"><span class="section-lead">比較早期的</span><strong class="section-focus">兩套現場系統。</strong></h2>
-          <p class="editorial-intro" data-i18n="workIntro">這兩套比較早做，做法一樣：先把問題講清楚，再把工程、營運和做決定的人串起來，一直做到結果能被驗證。</p>
-        </div>
-
-        <article class="case-study case-intel reveal motion-zone" data-reflective data-case-flow>
-          <div class="case-number">01</div>
-          <div class="case-copy">
-            <div class="case-labels"><span data-i18n="intelLabel1">市場情報</span><span data-i18n="intelLabel2">平行採集</span><span data-i18n="intelLabel3">曝光稽核</span><span>2026</span></div>
-            <h3 data-i18n-html="intelTitle">競品情報與<br />曝光稽核</h3>
-            <p data-i18n="intelDesc">一套系統做兩件事。每天平行巡 200 多個網站和 App，把橫幅、標誌和遊戲版位整理成查得回去的情報；再把每個遊戲的曝光位置排出來，產出可以稽核的報表。需求拆解、規則和例外是我負責，自動化和復原流程我也直接下去補。</p>
-            <dl class="case-facts">
-              <div><dt data-i18n="scope">範圍</dt><dd data-i18n="intelFact1">200+ 站台與應用程式 · 每日排程</dd></div>
-              <div><dt data-i18n="workflow">流程</dt><dd data-i18n="intelFact2">採集 → 視覺辨識 → 去重排名 → 閘門 → 覆核 → 報表</dd></div>
-              <div><dt data-i18n="reliability">可靠性</dt><dd data-i18n="intelFact3">374 項離線測試 · 失敗即阻斷 · 自動重試與復原</dd></div>
-            </dl>
-          </div>
-          <div class="crawl-board" data-crawl aria-label="平行採集示意" data-i18n-aria="crawlAria">
-            <div class="crawl-head">
-              <span class="demo-tag" data-i18n="crawlDemo">示意：模擬節奏</span>
-              <div class="crawl-workers" role="radiogroup" aria-label="平行工作數" data-i18n-aria="crawlWorkersAria">
-                <span data-i18n="crawlWorkers">平行工作數</span>
-                <button type="button" role="radio" aria-checked="false" data-crawl-workers="1">1</button>
-                <button type="button" role="radio" aria-checked="false" data-crawl-workers="4">4</button>
-                <button type="button" role="radio" aria-checked="true" data-crawl-workers="12">12</button>
-                <button type="button" role="radio" aria-checked="false" data-crawl-workers="24">24</button>
-              </div>
-              <button type="button" class="crawl-run" data-crawl-run data-i18n="crawlRun">重新執行</button>
-            </div>
-            <div class="crawl-lanes" data-crawl-lanes aria-hidden="true"></div>
-            <div class="crawl-grid" data-crawl-grid aria-hidden="true"></div>
-            <div class="crawl-stats">
-              <div><small data-i18n="crawlDone">完成</small><b data-crawl-done>0 / 200</b></div>
-              <div><small data-i18n="crawlRetry">自動重試</small><b data-crawl-retry>0</b></div>
-              <div><small data-i18n="crawlReview">待人工覆核</small><b data-crawl-review>0</b></div>
-              <div><small data-i18n="crawlClock">模擬時鐘</small><b data-crawl-clock>00:00</b></div>
-            </div>
-            <ul class="crawl-legend" aria-hidden="true">
-              <li><i class="s-queue"></i><span data-i18n="crawlQueued">排隊</span></li>
-              <li><i class="s-capture"></i><span data-i18n="crawlCapture">採集</span></li>
-              <li><i class="s-read"></i><span data-i18n="crawlRead">辨識</span></li>
-              <li><i class="s-review"></i><span data-i18n="crawlReviewKey">待覆核</span></li>
-              <li><i class="s-done"></i><span data-i18n="crawlDoneKey">完成</span></li>
-            </ul>
-          </div>
-          <details class="evidence-drawer" data-evidence-drawer>
-            <summary>
-              <span class="evidence-summary-index">E / 01</span>
-              <span class="evidence-summary-copy"><b class="evidence-label-open" data-i18n="evidenceOpen">展開案例證據</b><b class="evidence-label-close" data-i18n="evidenceClose">收合案例證據</b><small data-i18n="evidenceHint">決策 · 補位 · 驗證</small></span>
-              <span class="evidence-summary-source" data-i18n="evidenceSource">HERMES 知識庫 / 公開摘要</span>
-              <i class="evidence-toggle" aria-hidden="true"></i>
-            </summary>
-            <div class="evidence-drawer-body">
-              <div class="evidence-grid">
-                <article><span>01</span><small data-i18n="evidenceFriction">現場阻力</small><p data-i18n="intelEvidence1">訊號藏在圖片、彈窗與動態格位裡；同一份畫面重跑可能辨識漂移，採集失敗也不能被誤讀成「沒有曝光」。</p></article>
-                <article><span>02</span><small data-i18n="evidenceDecision">關鍵決策</small><p data-i18n="intelEvidence2">採集、辨識、排名、覆核分層；本地模型先讀，不確定才交給較強模型；模糊比對只提候選，人核准的別名才算數。</p></article>
-                <article><span>03</span><small data-i18n="evidenceStepIn">技術補位</small><p data-i18n="intelEvidence3">平行瀏覽器與模擬器工作、依市場隔離網路路徑、影像指紋與版本選定、每天最多兩輪離線修復，之後交給人。</p></article>
-                <article><span>04</span><small data-i18n="evidenceVerify">如何驗證</small><p data-i18n="intelEvidence4">品質閘門沒過就不發報表；用故障注入、並行壓力測試與真實瀏覽器回讀驗收。</p></article>
-              </div>
-              <p class="evidence-boundary" data-i18n="evidenceBoundary">公開版已移除站名、內部路徑、帳密與營運敏感數據。</p>
-            </div>
-          </details>
-        </article>
-
-        <article class="case-study case-governance reveal motion-zone" data-reflective data-case-flow>
-          <div class="case-number">02</div>
-          <div class="case-copy">
-            <div class="case-labels"><span data-i18n="case3Label1">使用治理</span><span data-i18n="case3Label2">權限與成本</span><span>2026</span></div>
-            <h3 data-i18n-html="case3Title">部門人工智慧<br />治理平台</h3>
-            <p data-i18n="case3Desc">把個人用的工具、自建的代理、組織名單和成本放在同一個畫面。我把主管要的管理需求變成能執行的規則，處理正式資料來源、權限範圍和資料新不新鮮的問題。</p>
-            <dl class="case-facts">
-              <div><dt data-i18n="sources">來源</dt><dd data-i18n="case3Fact1">單一登入 · 代理分析資料</dd></div>
-              <div><dt data-i18n="control">控制</dt><dd data-i18n="case3Fact2">權限 · 身分 · 新鮮度</dd></div>
-              <div><dt data-i18n="transition">轉換</dt><dd data-i18n="case3Fact3">影子比對，不覆蓋正式來源</dd></div>
-            </dl>
-          </div>
-          <div class="governance-map" aria-label="治理資料流" data-i18n-aria="case3Aria">
-            <div class="route-legend flow-sequence" style="--flow-delay: .06s" aria-hidden="true">
-              <span><i class="legend-authoritative"></i><span data-i18n="authoritativeRoute">正式寫入</span></span>
-              <span><i class="legend-shadow"></i><span data-i18n="shadowRoute">影子比對</span></span>
-            </div>
-
-            <div class="governance-source source-a flow-sequence" style="--flow-delay: .16s">
-              <span class="source-code">A</span><div><b data-i18n="officialData">正式資料</b><small data-i18n="officialSource">正式來源</small></div><i class="source-state"></i>
-            </div>
-            <div class="governance-source source-b flow-sequence" style="--flow-delay: .32s">
-              <span class="source-code">B</span><div><b data-i18n="agentData">代理資料</b><small data-i18n="operationalSource">營運來源</small></div><i class="source-state"></i>
-            </div>
-            <div class="governance-source source-c flow-sequence" style="--flow-delay: .48s">
-              <span class="source-code">C</span><div><b>MCP</b><small data-i18n="shadowOnly">僅供影子比對</small></div><i class="source-state"></i>
-            </div>
-
-            <div class="governance-gate flow-sequence" style="--flow-delay: .76s">
-              <span>01</span><b data-i18n="policyGate">規則閘門</b><small data-i18n-html="policyGateDetail">身分 · 權限<br />新鮮度</small>
-            </div>
-            <div class="governance-hub flow-sequence" style="--flow-delay: 1.02s">
-              <em>03 / 03</em><span data-i18n="accessControl">權限控制</span><strong data-i18n="portal">平台</strong><small data-i18n-html="portalDetail">成本 · 用量<br />身分</small>
-            </div>
-
-            <svg viewBox="0 0 560 590" role="presentation" aria-hidden="true">
-              <defs>
-                <linearGradient id="governance-route-metal" x1="0" y1="0" x2="1" y2="0">
-                  <stop offset="0" stop-color="#4d555b" /><stop offset=".5" stop-color="#aeb3b6" /><stop offset="1" stop-color="#343b40" />
-                </linearGradient>
-              </defs>
-              <path class="governance-route route-a" pathLength="1" d="M190 120 C248 120 226 295 258 295" />
-              <path class="governance-route route-b" pathLength="1" d="M190 295 C218 295 234 295 258 295" />
-              <path class="governance-route shadow-path" d="M190 470 C248 470 226 295 258 295" />
-              <path class="governance-route route-output" pathLength="1" d="M340 295 C362 295 383 295 402 295" />
-              <circle class="route-junction" cx="258" cy="295" r="4" />
-              <circle class="route-checkpoint" cx="382" cy="295" r="3" />
-            </svg>
-
-            <div class="route-audit flow-sequence" style="--flow-delay: 1.2s">
-              <span><i></i><b data-i18n="authoritativeHealthy">正式來源有效</b></span>
-              <span><i></i><b data-i18n="shadowProtected">影子資料不覆寫</b></span>
-            </div>
-          </div>
-          <details class="evidence-drawer" data-evidence-drawer>
-            <summary>
-              <span class="evidence-summary-index">E / 02</span>
-              <span class="evidence-summary-copy"><b class="evidence-label-open" data-i18n="evidenceOpen">展開案例證據</b><b class="evidence-label-close" data-i18n="evidenceClose">收合案例證據</b><small data-i18n="evidenceHint">決策 · 補位 · 驗證</small></span>
-              <span class="evidence-summary-source" data-i18n="evidenceSource">HERMES 知識庫 / 公開摘要</span>
-              <i class="evidence-toggle" aria-hidden="true"></i>
-            </summary>
-            <div class="evidence-drawer-body">
-              <div class="evidence-grid">
-                <article><span>01</span><small data-i18n="evidenceFriction">現場阻力</small><p data-i18n="case3Evidence1">用量、成本、身分與組織關係來自不同系統；缺資料若被當成零，管理判斷就會失真。</p></article>
-                <article><span>02</span><small data-i18n="evidenceDecision">關鍵決策</small><p data-i18n="case3Evidence2">正式資料來源只能讀、不能改；影子比對不准蓋掉它，對不上的資料就標成「未知」，不會當成零。</p></article>
-                <article><span>03</span><small data-i18n="evidenceStepIn">技術補位</small><p data-i18n="case3Evidence3">把資料匯入、身分對應和成本快照接起來，再依角色過濾每個人看得到的範圍。</p></article>
-                <article><span>04</span><small data-i18n="evidenceVerify">如何驗證</small><p data-i18n="case3Evidence4">以權限路由測試、資料新鮮度提示與上游失效情境，確認不越權、不洩漏，也不產生假零值。</p></article>
-              </div>
-              <p class="evidence-boundary" data-i18n="evidenceBoundary">公開版已移除站名、內部路徑、帳密與營運敏感數據。</p>
-            </div>
-          </details>
-        </article>
-      </section>
-
-      <div class="speed-band" data-speed-band aria-hidden="true">
-        <div class="band-row band-serif" data-band-dir="1"><span>Skills ✦ Projects ✦ Connections ✦ Skills ✦ Projects ✦ Connections ✦ Skills ✦ Projects ✦ Connections ✦</span></div>
-        <div class="band-row band-sans" data-band-dir="-1"><span>ONE MAP ✦ EVERYTHING LINKED ✦ ONE MAP ✦ EVERYTHING LINKED ✦ ONE MAP ✦ EVERYTHING LINKED ✦</span></div>
       </div>
+      <div class="tiles" role="group" aria-label="Jurisdictions, arrow keys to move" data-zh-aria="法域，用方向鍵移動"></div>
+      <figcaption>
+        <p class="record" aria-live="polite"><strong id="rec-name"></strong> <span id="rec-text"></span></p>
+        <p class="note" data-zh="示意圖：總數是真的，哪一格屬於哪種來源是示意。">Illustration: the totals are real, but which tile has which source is not.</p>
+      </figcaption>
+    </figure>
+  <dl class="scope">
+    <div><dt data-zh="線上博弈網站">Online gaming sites</dt><dd>153</dd></div>
+    <div><dt data-zh="追蹤法律狀態的法域">Jurisdictions with legal status tracked</dt><dd>65</dd></div>
+    <div><dt data-zh="法案">Bills</dt><dd>24</dd></div>
+    <div><dt data-zh="訴訟與執法行動">Court and enforcement actions</dt><dd>22</dd></div>
+    <div><dt data-zh="上市公司四年財務比較">Listed firms, four years of financials</dt><dd>24</dd></div>
+    <div><dt data-zh="國家進口資料">Countries of import data</dt><dd>155</dd></div>
+  </dl>
+  </div>
+  <h3 class="sub" data-zh="一個說法怎麼變成判斷">How a claim becomes a judgment</h3>
+  <ol class="chain">
+    <li><h4 data-zh="來源">Source</h4><p data-zh="州監管機關報告、SEC 文件、海關提單、公司年報與產業媒體。每筆都附連結。">State regulator reports, SEC filings, customs records, annual reports and trade press. Every legal entry links to one.</p></li>
+    <li><h4 data-zh="事實">Fact</h4><p data-zh="事實和假說分開存放。另一個 AI 模型重讀了 238 項引用。">Facts are stored apart from hypotheses. A second AI model re-read 238 cited claims.</p></li>
+    <li><h4 data-zh="假說">Hypothesis</h4><p data-zh="37 個假說，每一個都同時列出支持與反對的證據。">There are 37, and each one lists the evidence for and against it.</p></li>
+    <li><h4 data-zh="預測">Forecast</h4><p data-zh="7 個預測，都寫明期限與信心程度，之後可以對答案。">There are 7, each with a deadline and a confidence level, so they can be checked later.</p></li>
+  </ol>
+</section>
 
-      <section class="atlas-section section-shell" id="atlas" aria-labelledby="atlas-title" data-chapter-frame data-folio="06 — 2026">
-        <div class="chapter-register" aria-hidden="true"><span>06</span><svg class="telemetry-glyph" viewBox="0 0 64 64"><use href="assets/telemetry.svg#bearing"></use></svg><i></i><b data-i18n="chapterAtlas">能力地圖</b><small>NING / 2026</small></div>
-        <div class="section-heading reveal">
-          <p class="section-index" data-i18n="atlasIndex">06 / 能力地圖</p>
-          <h2 id="atlas-title" data-i18n-html="atlasTitle"><span class="section-lead">技能和專案</span><strong class="section-focus">其實都連在一起。</strong></h2>
-          <p class="editorial-intro" data-i18n="atlasIntro">左邊偏管理和治理，右邊偏動手做；上面是面對人和組織，下面是面對系統和資料。點一個節點，看它跟哪些專案、技能接在一起。</p>
-        </div>
-        <div class="atlas reveal" data-atlas>
-          <div class="atlas-filters" role="radiogroup" aria-label="篩選" data-i18n-aria="atlasFilterAria">
-            <button type="button" role="radio" aria-checked="true" data-atlas-filter="all"><span data-i18n="atlasAll">全部</span></button>
-            <button type="button" role="radio" aria-checked="false" data-atlas-filter="skill"><span data-i18n="atlasSkills">技能</span></button>
-            <button type="button" role="radio" aria-checked="false" data-atlas-filter="project"><span data-i18n="atlasProjects">專案</span></button>
-          </div>
-          <div class="atlas-stage">
-            <svg class="atlas-map" viewBox="0 0 1000 640" role="img" aria-labelledby="atlas-title" data-atlas-svg>
-              <g class="atlas-axes" aria-hidden="true">
-                <line x1="40" y1="320" x2="960" y2="320" />
-                <line x1="500" y1="30" x2="500" y2="610" />
-              </g>
-              <g data-atlas-edges></g>
-              <g data-atlas-nodes></g>
-            </svg>
-            <span class="atlas-axis ax-left" data-i18n="axLeft">管理 · 治理</span>
-            <span class="atlas-axis ax-right" data-i18n="axRight">動手實作</span>
-            <span class="atlas-axis ax-top" data-i18n="axTop">面對人與組織</span>
-            <span class="atlas-axis ax-bottom" data-i18n="axBottom">面對系統與資料</span>
-          </div>
-          <aside class="atlas-detail" aria-live="polite">
-            <small data-atlas-kind data-i18n="atlasHint">點一個節點</small>
-            <b data-atlas-name>—</b>
-            <p data-atlas-desc data-i18n="atlasHintText">圓點是技能，方塊是做過的專案類型。線代表這個專案有用到這個技能。</p>
-            <ul data-atlas-links></ul>
-          </aside>
-        </div>
-      </section>
-
-      <section class="system-section chapter-inverse" id="system" aria-labelledby="system-title" data-chapter-frame data-folio="07 — 2026">
-        <svg class="topo" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none">
-          <path d="M-40 140 C160 60 320 220 520 150 S860 40 1240 170" /><path d="M-40 190 C170 110 330 270 530 200 S870 90 1240 220" />
-          <path d="M-40 250 C180 170 340 330 540 260 S880 150 1240 280" /><path d="M120 520 C220 420 420 440 460 540 S300 700 180 640 S60 600 120 520Z" />
-          <path d="M160 540 C230 470 380 480 410 550 S290 660 200 620 S120 590 160 540Z" /><path d="M200 555 C250 515 340 520 360 560 S280 620 225 600 S175 585 200 555Z" />
-          <path d="M760 520 C880 440 1080 470 1110 580 S940 760 820 700 S690 610 760 520Z" /><path d="M800 545 C890 490 1040 510 1060 590 S930 710 840 670 S750 610 800 545Z" />
-          <path d="M-40 720 C200 650 420 780 640 720 S1000 640 1240 730" /></g></svg>
-        <div class="chapter-register" aria-hidden="true"><span>07</span><svg class="telemetry-glyph telemetry-waveform" viewBox="0 0 96 32"><use href="assets/telemetry.svg#waveform"></use></svg><i></i><b data-i18n="chapterMethod">工作方式</b><small>NING / 2026</small></div>
-        <div class="section-shell system-inner">
-          <div class="section-heading light reveal">
-            <p class="section-index" data-i18n="methodIndex">07 / 工作方式</p>
-            <h2 id="system-title" data-i18n-html="methodTitle"><span class="section-lead">需求很模糊的時候</span><strong class="section-focus">我怎麼往下做。</strong></h2>
-            <p class="editorial-intro" data-i18n="methodIntro">從把需求問清楚、做決定，到寫程式、交付，我一路自己接著做。</p>
-          </div>
-          <div class="decision-stack reveal">
-            <div class="stack-row stack-input"><span>01</span><b data-i18n="step1">現場問題</b><p data-i18n="step1Desc">使用情境 · 資料限制 · 人工作業 · 真實風險</p></div>
-            <div class="stack-arrow" aria-hidden="true">↓</div>
-            <div class="stack-row"><span>02</span><b data-i18n="step2">問題定義</b><p data-i18n="step2Desc">範圍 · 成功條件 · 優先順序 · 責任邊界</p></div>
-            <div class="stack-arrow" aria-hidden="true">↓</div>
-            <div class="stack-row stack-ai"><span>03</span><b data-i18n="step3">原型與整合</b><p data-i18n="step3Desc">流程設計 · 技術驗證 · 資料串接 · 例外處理</p></div>
-            <div class="stack-arrow" aria-hidden="true">↓</div>
-            <div class="stack-row stack-human"><span>04</span><b data-i18n="step4">跨職能檢核</b><p data-i18n="step4Desc">工程 · 營運 · 使用者 · 決策者共同確認</p></div>
-            <div class="stack-arrow" aria-hidden="true">↓</div>
-            <div class="stack-row stack-output"><span>05</span><b data-i18n="step5">可驗證交付</b><p data-i18n="step5Desc">證據 · 可靠性 · 成本 · 後續行動</p></div>
-          </div>
-          <div class="capabilities reveal">
-            <p class="capability-title" data-i18n="toolsTitle">協作與實作工具</p>
-            <div class="capability-list">
-              <span>Playwright</span><span>Python</span><span>FastAPI</span><span>React</span><span>PixiJS</span><span>SQLite</span><span>DuckDB</span><span>OpenCV</span>
-              <span data-i18n="visionModels">視覺模型</span><span data-i18n="permissions">權限控制</span><span data-i18n="scheduler">Windows 排程器</span><span data-i18n="humanLoop">人工覆核</span><span data-i18n="evidenceDesign">證據設計</span>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="trajectory-section section-shell" id="trajectory" aria-labelledby="trajectory-title" data-chapter-frame data-folio="08 — 2026">
-        <div class="chapter-register" aria-hidden="true"><span>08</span><svg class="telemetry-glyph" viewBox="0 0 64 64"><use href="assets/telemetry.svg#bearing"></use></svg><i></i><b data-i18n="chapterTrajectory">成長軌跡</b><small>NING / 2026</small></div>
-        <div class="section-heading reveal">
-          <p class="section-index" data-i18n="trajectoryIndex">08 / 成長軌跡</p>
-          <h2 id="trajectory-title" data-i18n-html="trajectoryTitle"><span class="section-lead">從協調別人做</span><strong class="section-focus">到自己下場做。</strong></h2>
-        </div>
-        <ol class="timeline">
-          <li class="reveal"><time datetime="2026-03" data-code="03·26"><span data-i18n="monthMar">三月</span><svg class="timeline-glyph" viewBox="0 0 96 32" aria-hidden="true"><use href="assets/telemetry.svg#waveform"></use></svg></time><div><span>01</span><h3 data-i18n="role1">環境排障</h3><p data-i18n="role1Desc">處理執行環境、閘道、登入、WSL 與訊息整合，先讓團隊工具穩定連線。</p></div></li>
-          <li class="reveal"><time datetime="2026-04" data-code="04·26"><span data-i18n="monthApr">四月</span><svg class="timeline-glyph" viewBox="0 0 96 48" aria-hidden="true"><use href="assets/telemetry.svg#nodes"></use></svg></time><div><span>02</span><h3 data-i18n="role2">方案整合</h3><p data-i18n="role2Desc">把爬取、視覺辨識、覆核、儲存和報表接成一條流程，之後每次都能再改。</p></div></li>
-          <li class="reveal"><time datetime="2026-07" data-code="07·26"><span data-i18n="monthJul">七月</span><svg class="timeline-glyph" viewBox="0 0 64 64" aria-hidden="true"><use href="assets/telemetry.svg#reticle"></use></svg></time><div><span>03</span><h3 data-i18n="role3">交付可靠性</h3><p data-i18n="role3Desc">導入復原、告警、排程驗證、網路隔離與預設阻斷行為。</p></div></li>
-          <li class="reveal"><time datetime="2026-08" data-code="08·26"><span data-i18n="monthAug">八月</span><svg class="timeline-glyph" viewBox="0 0 64 64" aria-hidden="true"><use href="assets/telemetry.svg#bearing"></use></svg></time><div><span>04</span><h3 data-i18n="role4">治理與落地</h3><p data-i18n="role4Desc">讓主管看得到權限、身分、成本，也看得到資料新不新鮮、是不是從正式來源來的。</p></div></li>
-          <li class="reveal"><time datetime="2026-09" data-code="09·26"><span data-i18n="monthSep">九月</span><svg class="timeline-glyph" viewBox="0 0 96 48" aria-hidden="true"><use href="assets/telemetry.svg#nodes"></use></svg></time><div><span>05</span><h3 data-i18n="role5">設計知識庫</h3><p data-i18n="role5Desc">把散落的設計資產整理成本體論知識庫，讓後續的代理有可以查的設計依據。</p></div></li>
-          <li class="reveal"><time datetime="2026-10" data-code="10·26"><span data-i18n="monthOct">十月</span><svg class="timeline-glyph" viewBox="0 0 96 32" aria-hidden="true"><use href="assets/telemetry.svg#waveform"></use></svg></time><div><span>06</span><h3 data-i18n="role6">取代外包的產線</h3><p data-i18n="role6Desc">行銷素材從外包轉為自動化產線量產；開始建置對話產生原型的平台，監督代理全天候派工，一天只批准一次。</p></div></li>
-          <li class="reveal"><time datetime="2026-11" data-code="11·26"><span data-i18n="monthNov">十一月</span><svg class="timeline-glyph" viewBox="0 0 64 64" aria-hidden="true"><use href="assets/telemetry.svg#calibration"></use></svg></time><div><span>07</span><h3 data-i18n="role7">地端模型與代理維運</h3><p data-i18n="role7Desc">商務助手跑在公司 GPU 伺服器上；廣告逐格拆解進知識庫；戰情室看得到每個代理。</p></div></li>
-        </ol>
-      </section>
-
-      <section class="experiments-section section-shell" id="experiments" aria-labelledby="experiments-title" data-chapter-frame data-folio="09 — 2026">
-        <div class="chapter-register" aria-hidden="true"><span>09</span><svg class="telemetry-glyph telemetry-nodes" viewBox="0 0 96 48"><use href="assets/telemetry.svg#nodes"></use></svg><i></i><b data-i18n="chapterExperiments">實作探索</b><small>NING / 2026</small></div>
-        <div class="section-heading compact reveal"><p class="section-index" data-i18n="experimentsIndex">09 / 實作探索</p><h2 id="experiments-title" data-i18n-html="experimentsTitle"><span class="section-lead">其他</span><strong class="section-focus">做過的東西。</strong></h2></div>
-        <div class="experiment-grid">
-          <article class="experiment-card reveal" data-reflective><span data-i18n="exp1Label">機器學習 / 可解釋性</span><h3 data-i18n="exp1Title">生存幾何</h3><p data-i18n="exp1Desc">把每個乘客當成一個完整的人來看，用特徵壓力、原型和規則探索去解釋模型為什麼這樣預測。</p><a href="https://github.com/Nyannnnning/Kaggle-Titanic-Playground" data-i18n="viewRepo">查看公開程式庫 ↗</a></article>
-          <article class="experiment-card reveal" data-reflective><span data-i18n="exp2Label">遊戲 / 模擬</span><h3 data-i18n="exp2Title">翡翠猛虎</h3><p data-i18n="exp2Desc">用 PixiJS 做的老虎機原型，跑了一百萬局模擬來驗證遊戲數學。</p></article>
-          <article class="experiment-card reveal" data-reflective><span data-i18n="exp3Label">工作紀錄 / 自動化</span><h3 data-i18n="exp3Title">代理工作紀錄</h3><p data-i18n="exp3Desc">從多個程式代理收集完成事件，去重、摘要、推播並保留可回查的工作證據。</p></article>
-          <article class="experiment-card reveal" data-reflective><span data-i18n="exp4Label">網站 / 產品交付</span><h3 data-i18n="exp4Title">企業網站交付</h3><p data-i18n="exp4Desc">使用 Next.js、內容結構與可攜式預覽，把規格文件轉成可交付的品牌網站。</p></article>
-          <article class="experiment-card reveal" data-reflective><span data-i18n="exp5Label">LLM 工具 / 治理</span><h3 data-i18n="exp5Title">有額度的美術工作台</h3><p data-i18n="exp5Desc">模型呼叫全部走伺服器代理：帳號需管理員核准、每人與全站每日額度、一鍵停用模型、每位使用者的用量紀錄。</p></article>
-          <article class="experiment-card reveal" data-reflective><span data-i18n="exp6Label">動畫 / 管線</span><h3 data-i18n="exp6Title">單張插畫變動畫</h3><p data-i18n="exp6Desc">從一張角色插畫做出骨骼動畫：3D 步態投影、次級運動、骨骼減量，加上自動檢查。目標是每做一個新角色，要修的輪數就少一點。</p></article>
-        </div>
-      </section>
-
-      <section class="github-section" id="github" aria-labelledby="github-title" data-chapter-frame data-folio="10 — 2026">
-        <div class="github-noise" aria-hidden="true"></div>
-        <div class="chapter-register" aria-hidden="true"><span>10</span><svg class="telemetry-glyph" viewBox="0 0 64 64"><use href="assets/telemetry.svg#calibration"></use></svg><i></i><b data-i18n="chapterGithub">進一步了解</b><small>NING / 2026</small></div>
-        <div class="section-shell github-inner reveal">
-          <p class="section-index" data-i18n="githubIndex">10 / 進一步了解</p>
-          <h2 id="github-title" data-i18n-html="githubTitle"><span class="section-lead">想看實際的東西</span><strong class="section-focus">去 GitHub。</strong></h2>
-          <div class="github-copy">
-            <p class="editorial-intro" data-i18n="githubDesc">網站放的是做法和案例。GitHub 放能公開的程式、實驗和版本紀錄，連後來沒採用的嘗試也在裡面。</p>
-            <a class="button button-light" href="https://github.com/Nyannnnning"><span data-i18n="followGithub">前往 GitHub</span><span aria-hidden="true">↗</span></a>
-          </div>
-          <div class="github-ledger" data-reflective aria-label="GitHub 公開實作摘要" data-i18n-aria="githubAria">
-            <div><span>01</span><b data-i18n="curate">專案</b><small data-i18n="curateDesc">程式與操作文件</small></div>
-            <div><span>02</span><b data-i18n="verifyAction">實驗</b><small data-i18n="verifyDesc">假設、結果與迭代</small></div>
-            <div><span>03</span><b data-i18n="explain">版本</b><small data-i18n="explainDesc">變更、取捨與學習</small></div>
-          </div>
-        </div>
-      </section>
-      <div class="speed-band band-closing" data-speed-band aria-hidden="true">
-        <div class="band-row band-serif" data-band-dir="-1"><span>Define it ✦ Build it ✦ Gate it ✦ Run it daily ✦ Define it ✦ Build it ✦ Gate it ✦ Run it daily ✦</span></div>
-        <div class="band-row band-sans" data-band-dir="1"><span>THANKS FOR SCROLLING ✦ THANKS FOR SCROLLING ✦ THANKS FOR SCROLLING ✦</span></div>
+<section class="ai" id="ai">
+  <div class="ai-head">
+    <h2 data-zh="讓 AI 代理進到日常工作">Putting AI agents into daily work</h2>
+    <p data-zh="我協調 28 個 AI 專案，服務將近一百人的部門。團隊已完成 168 張工單、上線 50 多個代理，30 天活躍率是 73%。">I coordinate 28 AI projects for a department of nearly 100 people. The team has closed 168 tickets and launched more than 50 agents, with 73% 30-day active use.</p>
+  </div>
+  <div class="play line" id="line">
+    <div class="line-head">
+      <div>
+        <h3 data-zh="代理的成果上線前，先過四關">Four checks before an agent's work ships</h3>
+        <p data-zh="選一件工作，看它在哪一關被攔下來。">Pick a piece of work and see which check stops it.</p>
       </div>
-    </main>
+      <div class="seg cases" role="group" data-zh-aria="選擇工作" aria-label="Choose a piece of work"></div>
+    </div>
+    <div class="track">
+      <canvas aria-hidden="true"></canvas>
+      <ol class="stops">
+        <li><i class="dot"></i><strong data-zh="AI 代理">AI agent</strong><span class="state"></span></li>
+        <li><i class="dot"></i><strong data-zh="驗收測試">Acceptance tests</strong><span class="state"></span></li>
+        <li><i class="dot"></i><strong data-zh="掃描密鑰與帳密">A scan for keys and passwords</strong><span class="state"></span></li>
+        <li><i class="dot"></i><strong data-zh="由另一家公司的模型審查">Review by a different company's model</strong><span class="state"></span></li>
+        <li><i class="dot"></i><strong data-zh="由人核准">Approval by a person</strong><span class="state"></span></li>
+        <li><i class="dot"></i><strong data-zh="上線">Live</strong><span class="state"></span></li>
+      </ol>
+    </div>
+    <div class="line-foot">
+      <p class="play-log"></p>
+      <div class="ask">
+        <button type="button" class="btn solid" data-act="yes" data-zh="核准">Approve</button>
+        <button type="button" class="btn quiet" data-act="no" data-zh="退回">Send back</button>
+      </div>
+    </div>
+  </div>
+  <div class="bench">
+    <div>
+    <h3 id="bench-title" data-zh="實測開源模型">Testing open-weight models</h3>
+    <p class="setup" data-zh="在公司機器上比較兩個中國模型，用合成合約測試。">I compared two Chinese models on company hardware, using synthetic contracts.</p>
+    <table aria-labelledby="bench-title">
+      <thead><tr><th scope="col" data-zh="模型（4-bit）">Model (4-bit)</th><th scope="col" data-zh="每份秒數">Seconds per document</th><th scope="col" data-zh="欄位正確率">Extraction accuracy</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Qwen3.5-122B</th><td>8.5</td><td>98.3%</td></tr>
+        <tr><th scope="row">Qwen4-35B</th><td>3.9</td><td>93.3%</td></tr>
+      </tbody>
+    </table>
+    <p data-zh="小模型快了一倍以上，但正確率少了 5 個百分點。">The smaller model was more than twice as fast but lost five points of accuracy.</p>
+    </div>
+    <div>
+    <h3 data-zh="也用過的模型">Other models I have used</h3>
+    <ul class="also-used">
+      <li><strong>Qwen Heretic</strong> <span data-zh="移除拒答機制的 Qwen 改版。我用它了解模型安全，也真正體會到無限制開源模型的潛在威脅。">A modified Qwen with its refusals removed. I ran it to learn about model safety, and it showed me the potential threat an unrestricted open model poses.</span></li>
+      <li><strong>Mistral</strong> <span data-zh="法國 Mistral AI 的模型，用來評估本機部署。">Models from Mistral AI in France, which I evaluated for local deployment.</span></li>
+    </ul>
+    </div>
+  </div>
+</section>
 
-    <footer class="site-footer">
-      <div><span class="footer-mark">N/</span><span class="signature" data-signature aria-hidden="true"><span class="sig-text">Ning</span><svg class="sig-swash" viewBox="0 0 220 30"><path pathLength="1" d="M6 18 C60 26 120 24 170 14 C186 11 200 9 214 6" /></svg></span><p data-i18n-html="footerTagline">FDE 團隊 PM。<br />做出來的東西要能驗證，也要真的有人在用。</p></div>
-      <div class="footer-links"><a href="#top" data-i18n="backTop">回到頂端 ↑</a><a href="https://github.com/Nyannnnning">GitHub ↗</a></div>
-      <p class="footer-meta"><span data-i18n="footerMeta">我主導，和 AI 一起做完</span> · <span data-year>2026</span></p>
-    </footer>
-  </body>
+<section class="exp" id="experience">
+  <h2 data-zh="經歷">Experience</h2>
+  <ol class="roles">
+    <li><p class="when" data-zh="2025 年 10 月至今">Oct 2025 to now</p><div><h3 data-zh="高級工程師，AI 推動組">Senior AI Enablement Specialist</h3><p data-zh="台灣上市遊戲公司">AI enablement team at a listed game company in Taiwan</p></div></li>
+    <li><p class="when" data-zh="2023 年 5 月至 2025 年 9 月">May 2023 to Sep 2025</p><div><h3 data-zh="主研究員">Head of Research</h3><p data-zh="Super Marketing Limited，台北，經濟情報與內容">Super Marketing Limited, Taipei, economic intelligence and content</p></div></li>
+    <li><p class="when" data-zh="2021 年 5 月至 2024 年 3 月">May 2021 to Mar 2024</p><div><h3 data-zh="行銷經理（兼職）">Marketing Manager, part-time</h3><p data-zh="Cats Upstairs，公共事務、教育與商業客戶的策略溝通">Cats Upstairs, strategic communication for public-affairs, education and commercial clients</p></div></li>
+    <li><p class="when" data-zh="2020 年 5 月至 2021 年 2 月">May 2020 to Feb 2021</p><div><h3 data-zh="業務開發代表">Business Development Representative</h3><p data-zh="Introv Limited，企業雲端軟體">Introv Limited, enterprise cloud software</p></div></li>
+  </ol>
+  <div class="also">
+    <div><h3 data-zh="學歷">Education</h3><p data-zh="國立臺灣大學國際企業學系學士，2014 至 2018">Bachelor's degree in International Business, National Taiwan University, 2014 to 2018</p></div>
+    <div><h3 data-zh="證照">Certifications</h3><ul class="certs">
+      <li>Engineer AI Agents with Agent Development Kit (ADK) <span data-zh="Google，2026 年 6 月">Google, June 2026</span></li>
+      <li>Model Context Protocol: Advanced Topics <span data-zh="Anthropic，2026 年">Anthropic, 2026</span></li>
+      <li>Foundry &amp; AIP Builder Foundations <span data-zh="Palantir，2026 年">Palantir, 2026</span></li>
+    </ul></div>
+    <div><h3 data-zh="語言">Languages</h3><p data-zh="中文與台語為母語，英文進階">Native Mandarin and Taiwanese, advanced English</p></div>
+  </div>
+</section>
+</main>
+
+<footer class="foot" id="contact">
+  <canvas class="lines" aria-hidden="true"></canvas>
+  <div class="foot-in">
+    <h2 data-zh="想談研究或 AI 代理，請到 LinkedIn 找我。">To talk about research or AI agents, message me on LinkedIn.</h2>
+    <div class="actions">
+      <a class="btn solid" href="https://www.linkedin.com/in/ning-chen-0bab26106" data-zh="開啟 LinkedIn">Open LinkedIn</a>
+      <a class="btn glass" data-lens="btn" href="https://github.com/Nyannnnning" data-zh="看 GitHub">View GitHub</a>
+    </div>
+    <p class="note" data-zh="地緣政治研究是我個人與過去工作的內容，不代表現任公司的立場。">My geopolitical research is my own and from past roles. It does not represent my current employer.</p>
+    <p class="note by" data-zh="這個網站由我主導，和 Claude 一起完成。">I directed this site and built it with Claude.</p>
+  </div>
+</footer>
+
+<svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute"><defs id="lenses"></defs></svg>
+<script src="main.js?v=20261230-1"></script>
+<script src="flow.js?v=20261230-1"></script>
+<script src="play.js?v=20261230-1"></script>
+</body>
 </html>
